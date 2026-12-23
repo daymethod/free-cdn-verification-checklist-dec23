@@ -1,2 +1,15 @@
-# free-cdn-verification-checklist-dec23
-Free CDN verification: bandwidth/request caps, cache TTL, purge, custom domain SSL, origin protection, image optimisation, edge regions, analytics, rate limits, quota-end behaviour.
+# Free CDN Verification Checklist (Dec 23)
+
+Before a free CDN serves a site or files, verify:
+
+- Monthly bandwidth and request caps
+- Cache rules/TTL and purge options
+- Custom domain + SSL
+- Origin protection and hotlink rules
+- Image optimisation/resizing
+- Edge regions and latency
+- Analytics/logs retention
+- DDoS/rate-limit basics
+- Quota-end behaviour: pause vs bill vs delete
+
+Daily checklists: https://t.me/day_method
